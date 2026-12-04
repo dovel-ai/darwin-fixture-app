@@ -18,6 +18,6 @@ require gopkg.in/yaml.v3 v3.0.1
 
 require github.com/pkg/errors v0.9.1
 
-require golang.org/x/text v0.14.0
+require golang.org/x/text v0.14.0 // pinned: do not upgrade until the width tables are re-checked (staging test of a deliberate pin)
 
 require github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
